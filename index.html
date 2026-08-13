@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Biblioteca</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Gestión de Biblioteca</h1>
+        <div class="form-container"></div>
+        <h3>Agregar Nuevo Libro</h3>
+        <input type="text" id="inputTitulo" placeholder="Título del libro">
+        <input type="text" id="inputAutor" placeholder="Autor">
+        <input type="text" id="inputISBN" placeholder="ISBN">
+        <button id="btnGuardar">Guardar Libro</button>
+    </div>
+    <div class="first-container">
+        <h3>Catálogo de Libros</h3>
+        <table id="tablaLibros">
+            <thead>
+                <tr>
+                    <th>Título</th>
+                    <th>Autor</th>
+                    <th>ISBN</th>
+                </tr>
+            </thead>
+            <tbody id="cuerpoTabla">
+            </tbody>
+        </table>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
